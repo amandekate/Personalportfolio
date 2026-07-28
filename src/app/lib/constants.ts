@@ -3,7 +3,7 @@ export const profile = {
   role: "Full Stack Developer & AI/ML Enthusiast",
   description:
     "I build scalable web applications and experiment with real-world AI solutions.",
-  image: "/111.png",
+  image: "/profile-new.png",
   resumeUrl: "/resume.pdf",
 };
 

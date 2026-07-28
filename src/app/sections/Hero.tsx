@@ -101,7 +101,7 @@ export default function Hero() {
         </Container>
       </header>
       <Container>
-        <div className="grid grid-cols-[minmax(0,1fr)_minmax(150px,42vw)] items-center gap-4 sm:grid-cols-[minmax(0,1fr)_minmax(190px,40vw)] sm:gap-6 md:grid-cols-[1fr_0.9fr] md:gap-16">
+        <div className="grid grid-cols-[minmax(0,1fr)_minmax(140px,42vw)] items-center gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(180px,40vw)] sm:gap-6 md:grid-cols-[1fr_0.88fr] md:gap-16 lg:gap-20">
           <div>
             <motion.h1
               {...textReveal}
@@ -109,12 +109,14 @@ export default function Hero() {
               onMouseEnter={handleWaveStart}
               className="hero-title text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-6xl"
             >
-              Hi, I&apos;m Aman{" "}
-              <span
-                className={`wave inline-block ${waveActive ? "wave-active" : ""}`}
-                onAnimationEnd={() => setWaveActive(false)}
-              >
-                &#128075;
+              <span className="inline-flex items-baseline gap-2 whitespace-nowrap">
+                <span>Hi, I&apos;m Aman</span>
+                <span
+                  className={`wave inline-block ${waveActive ? "wave-active" : ""}`}
+                  onAnimationEnd={() => setWaveActive(false)}
+                >
+                  &#128075;
+                </span>
               </span>
             </motion.h1>
             <motion.h2
@@ -124,7 +126,7 @@ export default function Hero() {
             >
               Full Stack Developer &amp;
               <br />
-              AI/ML Enthusiast
+              AI/ML Engineer
             </motion.h2>
             <motion.p
               {...textReveal}
@@ -159,18 +161,19 @@ export default function Hero() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.35 }}
             transition={{ duration: 0.75, ease: "easeOut", delay: 0.28 }}
-            className="relative flex min-h-[250px] items-center justify-center sm:min-h-[300px] md:min-h-[460px] md:justify-end md:pr-8"
+            className="relative flex min-h-[250px] items-end justify-center sm:min-h-[300px] md:min-h-[470px] md:items-center md:justify-end md:pr-4 lg:pr-2"
           >
-            <div className="absolute left-1/2 top-[40%] z-0 h-[140px] w-[140px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#A78BFA] opacity-35 blur-[90px] sm:h-[180px] sm:w-[180px] sm:blur-[100px] md:h-[340px] md:w-[340px] md:blur-[120px]" />
-            <div className="absolute left-[53%] top-[46%] z-0 h-[170px] w-[170px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#462687] opacity-15 blur-[90px] sm:h-[220px] sm:w-[220px] sm:blur-[100px] md:h-[380px] md:w-[380px] md:blur-[120px]" />
-            <Image
-              src={profile.image}
-              alt="Aman"
-              width={560}
-              height={560}
-              priority
-              className="relative z-10 w-[165px] object-contain grayscale brightness-110 contrast-110 drop-shadow-[0_24px_55px_rgba(0,0,0,0.45)] sm:w-[220px] md:w-[460px] [mask-image:linear-gradient(to_bottom,black_0%,black_68%,transparent_100%)]"
-            />
+            <div className="absolute left-1/2 top-[42%] z-0 h-[180px] w-[180px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.22)_0%,rgba(124,58,237,0.12)_35%,rgba(124,58,237,0.04)_55%,transparent_70%)] blur-[88px] sm:h-[220px] sm:w-[220px] sm:blur-[96px] md:left-[58%] md:top-[47%] md:h-[270px] md:w-[270px] md:blur-[110px] lg:left-[60%] lg:top-[48%] lg:h-[300px] lg:w-[300px] lg:blur-[120px]" />
+            <div className="relative z-10 md:translate-x-0 md:-translate-y-4 lg:translate-x-0 lg:-translate-y-5">
+              <Image
+                src={profile.image}
+                alt="Aman"
+                width={560}
+                height={560}
+                priority
+                className="w-[190px] object-contain grayscale brightness-[1.04] contrast-[1.03] [-webkit-mask-image:linear-gradient(to_bottom,#000_0%,#000_78%,transparent_100%)] [mask-image:linear-gradient(to_bottom,#000_0%,#000_78%,transparent_100%)] sm:w-[235px] md:w-[490px] lg:w-[535px]"
+              />
+            </div>
           </motion.div>
         </div>
       </Container>
