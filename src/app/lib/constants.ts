@@ -100,8 +100,8 @@ export const skills = [
 export const links = [
   {
     label: "Email",
-    value: "amandekate007.com",
-    href: "mailto:amandekate007.com",
+    value: "amandekate007@gmail.com",
+    href: "mailto:amandekate007gmail.com",
   },
   {
     label: "LinkedIn",
